@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ALL DAY TRAVEL AND TOURS — Umrah Packages</title>
+  <meta name="description" content="ALL DAY TRAVEL AND TOURS — Trusted Umrah packages. Book Umrah packages, hotels, flights, visas & transport." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo">AD</div>
+        <div>
+          <h1>ALL DAY TRAVEL AND TOURS</h1>
+          <p class="tag">Your Trusted Partner for Umrah & Hajj Journeys</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay">
+        <h2>Ready for your Umrah journey?</h2>
+        <p>Modern, comfortable Umrah packages — hotels close to Haram, flights, visas & transport.</p>
+        <a class="btn" href="#packages">View Packages</a>
+      </div>
+    </section>
+
+    <section id="packages" class="container packages-section">
+      <h2>Our Umrah Packages</h2>
+      <p class="muted">Choose from our curated packages — Eid & Ramadan specials available.</p>
+
+      <div class="cards">
+        <!-- Example packages -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1200&q=80" alt="Kaaba">
+          <div class="card-body">
+            <h3>Economy Umrah Package</h3>
+            <div class="price">$1,800</div>
+            <p class="duration">12 Nights Makkah + 8 Nights Madinah</p>
+            <ul class="details">
+              <li>Al Noor 3★ — 500m from Haram</li>
+              <li>Economy flight — Return</li>
+              <li>Shared transport, Visa processing</li>
+            </ul>
+            <div class="actions">
+              <a class="btn small" href="https://wa.me/923182017192?text=Hi%2C%20I%27m%20interested%20in%20Economy%20Umrah%20Package">Book on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" alt="Madinah">
+          <div class="card-body">
+            <h3>Premium Umrah Package</h3>
+            <div class="price">$3,500</div>
+            <p class="duration">12 Nights Makkah + 8 Nights Madinah</p>
+            <ul class="details">
+              <li>Makkah Grand 5★ — 100m walking distance</li>
+              <li>Business class flights — Return</li>
+              <li>Private transfers, Private guide</li>
+            </ul>
+            <div class="actions">
+              <a class="btn small" href="https://wa.me/923182017192?text=Hi%2C%20I%27m%20interested%20in%20Premium%20Umrah%20Package">Book on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552659888-8f2a1a9f6f3c?auto=format&fit=crop&w=1200&q=80" alt="Hotel">
+          <div class="card-body">
+            <h3>Family Umrah Package (4 pax)</h3>
+            <div class="price">$8,000</div>
+            <p class="duration">12 Nights Makkah + 8 Nights Madinah</p>
+            <ul class="details">
+              <li>Family Inn 4★ — Quad rooms</li>
+              <li>Economy flights, Private transfers</li>
+              <li>Kids activities included</li>
+            </ul>
+            <div class="actions">
+              <a class="btn small" href="https://wa.me/923182017192?text=Hi%2C%20I%27m%20interested%20in%20Family%20Umrah%20Package">Book on WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="muted">Want more packages? Contact us and we’ll create a custom package for you.</p>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>Why Choose ALL DAY TRAVEL AND TOURS</h2>
+      <div class="features">
+        <div class="feature">🕋 Expert Guidance</div>
+        <div class="feature">✈️ Best Flight Deals</div>
+        <div class="feature">🏨 Quality Hotels Near Haram</div>
+        <div class="feature">📞 24/7 Support</div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact & Booking</h2>
+      <p>Phone: +92 318 2017192</p>
+      <p>Email: info@alldaytravelandtours.com</p>
+      <p>WhatsApp: <a href="https://wa.me/923182017192">+92 318 2017192</a></p>
+      <form onsubmit="handleForm(event)" class="contact-form">
+        <input name="name" placeholder="Your name" required />
+        <input name="phone" placeholder="Phone or WhatsApp" required />
+        <select name="package">
+          <option value="">Select package (optional)</option>
+          <option>Economy Umrah Package - $1,800</option>
+          <option>Premium Umrah Package - $3,500</option>
+        </select>
+        <textarea name="message" placeholder="Message (optional)"></textarea>
+        <button class="btn" type="submit">Send via WhatsApp</button>
+      </form>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© ALL DAY TRAVEL AND TOURS — {YEAR}</p>
+      </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/923182017192?text=Hi%2C%20I%20want%20to%20book%20Umrah%20package" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+  <script>
+    function handleForm(e) {
+      e.preventDefault();
+      var f = e.target;
+      var name = encodeURIComponent(f.name.value || '');
+      var phone = encodeURIComponent(f.phone.value || '');
+      var pkg = encodeURIComponent(f.package.value || '');
+      var msg = encodeURIComponent(f.message.value || '');
+      var text = 'Name: ' + name + '%0APhone: ' + phone + '%0APackage: ' + pkg + '%0AMessage: ' + msg;
+      window.open('https://wa.me/923182017192?text=' + text, '_blank');
+    }
+    // replace YEAR placeholder
+    document.body.innerHTML = document.body.innerHTML.replace('{YEAR}', new Date().getFullYear());
+  </script>
+</body>
+</html>
